@@ -1,3 +1,5 @@
+Object Oriented Programming, College Sirius, Group 1.11.7.1, 2022
+
 [Домашняя работа №1 01-11](https://github.com/siriusdevs/oop_7-1_2022/wiki/01-11-%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D1%8F%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0) Классы и объекты: круг и треугольник
 
 [Домашняя работа №2 09-11](https://github.com/siriusdevs/oop_7-1_2022/wiki/09-11-%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D1%8F%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0) Новый функционал для круга и треугольника
